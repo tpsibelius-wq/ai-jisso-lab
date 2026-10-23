@@ -39,7 +39,7 @@ body{font-family:var(--jp);background:var(--paper);color:var(--ink);font-size:16
 p,li,span,h1,h2,h3{text-wrap:pretty;}                 /* 1文字だけ残る行を防ぐ */
 .sec__ja,.sec__lead,.svc__ti,.svc__tx,.flow__t,.flow__d,.about__tx,.cv__tx,.fig__lb{text-wrap:pretty;}
 .sec__ja,.svc__ti,.flow__t,.about__name{text-wrap:balance;}                 /* 見出しは行長を均等に */
-.sec__ja,.svc__ti,.plan__ti,.work__ti,.lane__ti,.mv__tx{word-break:auto-phrase;}   /* 見出しは文節で改行（対応ブラウザのみ） */
+.sec__ja,.svc__ti,.plan__ti,.work__ti,.lane__ti,.mv__tx,.side__sub{word-break:auto-phrase;}   /* 見出しは文節で改行（対応ブラウザのみ） */
 img{max-width:100%;display:block;}
 a{color:inherit;text-decoration:none;}
 .u-en{font-family:var(--en);font-weight:400;letter-spacing:.16em;text-transform:uppercase;}
@@ -419,6 +419,44 @@ a{color:inherit;text-decoration:none;}
   .side__lead{font-size:clamp(1.5rem,7.4vw,2rem);line-height:1.6;}
 }
 
+/* ===== PC：文字をもう一段大きく（スマホは上の値のまま） ===== */
+@media(min-width:901px){
+  .topbar a,.topbar .cta{font-size:15.5px;}
+  .side__tag{font-size:14px;}
+  .side__sub{font-size:16.5px;}
+  .side__cta{font-size:16.5px;}
+  .side__sub2{font-size:15px;}
+  .sec__ja{font-size:clamp(1.6rem,2.5vw,2.2rem);}
+  .sec__lead{font-size:18px;}
+  .fig__lb{font-size:16px;} .fig__from{font-size:16px;} .fig__note{font-size:14.5px;}
+  .svc__tx,.plan__tx,.flow__d,.ba__tx,.about__tx,.lane__tx{font-size:17px;}
+  .plan__ti,.svc__ti,.lane__ti{font-size:1.32rem;}
+  .work__ti{font-size:1.45rem;}
+  .plan__sub,.plan__note{font-size:15px;}
+  .means__ti{font-size:17.5px;} .means__list li{font-size:16px;} .means__foot{font-size:15.5px;}
+  .term{font-size:16.5px;}
+  .price__foot{font-size:16px;}
+  .flow__t{font-size:19px;}
+  .cmp{font-size:16.5px;} .cmp thead th{font-size:15px;} .cmp .note{font-size:14px;}
+  .about__name{font-size:1.7rem;}
+  .trust__t{font-size:18px;} .trust__d,.faq__body{font-size:16.5px;}
+  .faq summary{font-size:17.5px;}
+  .lane__hint{font-size:14px;} .contact__mail{font-size:16px;}
+  .form__intro,.field label,.consent{font-size:15.5px;}
+  .foot{font-size:14px;}
+}
+
+/* PCで画面の高さが低いとき（ノートPCなど）：左パネルの3ブロックを重ねず、上から順に並べる */
+@media(min-width:901px) and (max-height:800px){
+  .side{justify-content:space-between;padding-block:1.6rem 1.5rem;overflow-y:auto;}
+  .side__top,.side__btm{position:relative;top:auto;bottom:auto;left:auto;right:auto;}
+  .side__btm{justify-content:flex-end;}
+  .side__mid{margin-block:1.2rem;}
+  .side__scroll{display:none;}
+  .side__brand img{width:clamp(150px,11vw,180px);}
+  .side__sub{font-size:15px;}
+}
+
 </style>
 </head>
 <body>
@@ -433,7 +471,7 @@ a{color:inherit;text-decoration:none;}
     </div>
     <div class="side__mid">
       <h1 class="side__lead"><span>数百万円だった</span><span>“専用システム”を、</span><span><span class="ac" style="display:inline">手が届く値段</span>で</span></h1>
-      <p class="side__sub">見積・報告書・予約受付などの仕組みを、<br>いまの仕事のやり方に合わせてつくります。<br>初回の相談（30分）は無料です</p>
+      <p class="side__sub">見積・報告書・予約受付などの仕組みを、いまの仕事のやり方に合わせてつくります。<br>初回の相談（30分）は無料です</p>
     </div>
     <div class="side__btm">
       <span class="side__scroll">Scroll</span>
