@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">議事録アイコン</title>
+  <rect x="56" y="32" width="132" height="190" rx="16" fill="#FFFFFF" stroke="#0B3A63" stroke-width="10"/>
+  <g fill="#FFFFFF" stroke="#0B3A63" stroke-width="7"><circle cx="56" cy="70" r="10"/><circle cx="56" cy="112" r="10"/><circle cx="56" cy="154" r="10"/><circle cx="56" cy="196" r="10"/></g>
+  <path d="M90 76h70M90 106h70M90 136h44" stroke="#0A98A8" stroke-width="10" stroke-linecap="round"/>
+  <g transform="rotate(38 188 150)">
+    <rect x="174" y="70" width="30" height="112" rx="8" fill="#0A98A8" stroke="#0B3A63" stroke-width="9"/>
+    <path d="M174 182h30l-15 30Z" fill="#FFFFFF" stroke="#0B3A63" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M174 96h30" stroke="#0B3A63" stroke-width="9"/>
+  </g>
+</svg>

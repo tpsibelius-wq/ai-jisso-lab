@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">試作アイコン</title>
+  <rect x="44" y="44" width="168" height="120" rx="14" fill="#FFFFFF" stroke="#0B3A63" stroke-width="10"/>
+  <rect x="64" y="64" width="56" height="40" rx="8" fill="#0A98A8"/>
+  <path d="M138 72h52M138 94h36" stroke="#0A98A8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="64" y="120" width="128" height="26" rx="8" fill="#E9F7F5" stroke="#0A98A8" stroke-width="6"/>
+  <path d="M24 178h208l-16 30H40Z" fill="#0A98A8" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round"/>
+  <path d="m196 18 5 16M222 34l-14 10M168 24l8 14" stroke="#8BC53F" stroke-width="7" stroke-linecap="round"/>
+</svg>

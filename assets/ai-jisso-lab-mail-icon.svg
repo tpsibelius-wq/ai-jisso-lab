@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">メールアイコン</title>
+  <rect x="26" y="66" width="196" height="136" rx="18" fill="#FFFFFF" stroke="#0B3A63" stroke-width="10"/>
+  <path d="M34 76 124 146 214 76" fill="#E9F7F5" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34 192 98 136M214 192 150 136" stroke="#0B3A63" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="200" cy="72" r="30" fill="#0A98A8" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="M188 72h24M200 60v24" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+</svg>

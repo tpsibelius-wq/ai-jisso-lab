@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">書類のキャラクター</title>
+  <path d="M56 26h98l46 46v148a12 12 0 0 1-12 12H56a12 12 0 0 1-12-12V38a12 12 0 0 1 12-12Z" fill="#FFFFFF" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M49 132c30-14 60 6 90-6s44-8 56-2v96a7 7 0 0 1-7 7H56a7 7 0 0 1-7-7Z" fill="#0A98A8"/>
+  <path d="M56 26h98l46 46v148a12 12 0 0 1-12 12H56a12 12 0 0 1-12-12V38a12 12 0 0 1 12-12Z" fill="none" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M154 26v34a12 12 0 0 0 12 12h34" fill="#E9F7F5" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M74 66h52M74 92h86" stroke="#0A98A8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="100" cy="168" r="9.0" fill="#FFFFFF"/>
+  <circle cx="144" cy="168" r="9.0" fill="#FFFFFF"/>
+  <path d="M102 186q20 16 40 0" fill="none" stroke="#FFFFFF" stroke-width="9.0" stroke-linecap="round"/>
+  <path d="M212 104l8-14M226 116l14-8M230 138h16" stroke="#8BC53F" stroke-width="8" stroke-linecap="round"/>
+</svg>

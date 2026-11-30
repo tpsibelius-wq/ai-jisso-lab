@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">見積書アイコン</title>
+  <rect x="52" y="34" width="132" height="184" rx="16" fill="#FFFFFF" stroke="#0B3A63" stroke-width="10"/>
+  <path d="M52 50a16 16 0 0 1 16-16h100a16 16 0 0 1 16 16v26H52Z" fill="#0A98A8" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round"/>
+  <path d="m96 102 22 28 22-28M118 130v42M98 140h40M98 158h40" fill="none" stroke="#0A98A8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 196h50" stroke="#0B3A63" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="186" cy="188" r="31" fill="#8BC53F" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="m172 188 10 10 19-22" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

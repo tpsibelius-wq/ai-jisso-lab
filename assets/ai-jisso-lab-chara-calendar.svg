@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">カレンダーのキャラクター</title>
+  <rect x="34" y="58" width="188" height="164" rx="20" fill="#0A98A8" stroke="#0B3A63" stroke-width="10"/>
+  <path d="M54 58h148a20 20 0 0 1 20 20v26H34V78a20 20 0 0 1 20-20Z" fill="#FFFFFF" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="74" y="36" width="18" height="42" rx="9" fill="#0B3A63"/>
+  <rect x="164" y="36" width="18" height="42" rx="9" fill="#0B3A63"/>
+  <circle cx="72" cy="82" r="7" fill="#8BC53F"/><circle cx="184" cy="82" r="7" fill="#0A98A8"/>
+  <circle cx="106" cy="150" r="9.0" fill="#FFFFFF"/>
+  <circle cx="150" cy="150" r="9.0" fill="#FFFFFF"/>
+  <path d="M108 168q20 16 40 0" fill="none" stroke="#FFFFFF" stroke-width="9.0" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">外部AIサービスアイコン</title>
+  <path d="M92 46v22M128 46v22M164 46v22M92 188v22M128 188v22M164 188v22M46 92h22M46 128h22M46 164h22M188 92h22M188 128h22M188 164h22" stroke="#0B3A63" stroke-width="10" stroke-linecap="round"/>
+  <rect x="66" y="66" width="124" height="124" rx="20" fill="#0A98A8" stroke="#0B3A63" stroke-width="10"/>
+  <path d="m94 160 20-58 20 58M101 142h26M154 102v58" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

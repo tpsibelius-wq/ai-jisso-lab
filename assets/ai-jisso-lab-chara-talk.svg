@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">吹き出しのキャラクター</title>
+  <path d="M64 52h112c28 0 50 21 50 47v38c0 26-22 47-50 47h-58l-38 34c-6 5-15 1-15-7v-27h-1c-28 0-50-21-50-47V99c0-26 22-47 50-47Z" fill="#0A98A8" stroke="#0B3A63" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="98" cy="112" r="9.0" fill="#FFFFFF"/>
+  <circle cx="142" cy="112" r="9.0" fill="#FFFFFF"/>
+  <path d="M100 130q20 16 40 0" fill="none" stroke="#FFFFFF" stroke-width="9.0" stroke-linecap="round"/>
+  <path d="M214 30l8-14M228 42l14-8M232 64h16" stroke="#8BC53F" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">手直しアイコン</title>
+  <circle cx="112" cy="118" r="66" fill="none" stroke="#0B3A63" stroke-width="30" stroke-dasharray="24 27.8"/>
+  <circle cx="112" cy="118" r="56" fill="#0A98A8" stroke="#0B3A63" stroke-width="10"/>
+  <circle cx="112" cy="118" r="20" fill="#FFFFFF" stroke="#0B3A63" stroke-width="10"/>
+  <circle cx="188" cy="190" r="31" fill="#8BC53F" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="m174 190 10 10 19-22" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
