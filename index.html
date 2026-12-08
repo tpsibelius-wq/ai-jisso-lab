@@ -150,6 +150,8 @@ h1,h2,h3,.say{word-break:auto-phrase;}
 .fig__to small{font-size:.5em;margin-left:.1em;}
 .fig__note{margin-top:.8rem;font-size:15px;color:var(--ink-2);}
 .fig__note b{color:var(--main);}
+.fig__src{margin-top:.4rem;font-size:13px;color:var(--ink-2);}
+.fig__src a{color:inherit;text-decoration:underline;}
 
 /* できること */
 .svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);}
@@ -273,12 +275,12 @@ h1,h2,h3,.say{word-break:auto-phrase;}
 .field .req,.field .opt{font-size:13px;letter-spacing:.08em;margin-left:.6rem;padding:.1rem .55rem;border-radius:999px;}
 .field .req{background:var(--lime);color:var(--ink);}
 .field .opt{border:1px solid rgba(255,255,255,.6);}
-.field input[type=text],.field input[type=email],.field textarea{
+.field input[type=text],.field input[type=email],.field select,.field textarea{
   width:100%;font-family:var(--jp);font-size:16px;line-height:1.8;color:var(--ink);letter-spacing:.03em;
   background:#fff;border:2px solid transparent;padding:.8rem 1rem;border-radius:14px;}
 .field textarea{min-height:8.5rem;resize:vertical;}
 .field input::placeholder,.field textarea::placeholder{color:#8a959c;}
-.field input:focus,.field textarea:focus{outline:none;border-color:var(--lime);}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--lime);}
 .consent{display:flex;align-items:flex-start;gap:.7rem;font-size:16px;line-height:1.85;}
 .consent input{margin-top:.35rem;accent-color:var(--lime);width:20px;height:20px;flex:none;}
 .consent a{border-bottom:1px solid rgba(255,255,255,.6);}
@@ -494,6 +496,7 @@ h1,h2,h3,.say{word-break:auto-phrase;}
     <p class="fig__lb">専用システムをつくる費用</p>
     <p class="fig__row"><span class="fig__from">以前は数百万円</span><span class="fig__ar">→</span><span class="fig__to">数万円<small>から</small></span></p>
     <p class="fig__note">開発にAIを使うので、AIを使わない開発より短い期間と少ない費用でつくれます</p>
+    <p class="fig__src">※ 比較サイト「PRONIアイミツ」の実取引データでは、業務支援システムの開発費用の平均は約361万円です（<a href="https://imitsu.jp/cost/web-system/" target="_blank" rel="noopener">2026年6月15日更新の記事</a>）</p>
   </div>
   <p class="sec__lead">はじめる・つくる・続けるの3つに分けています。どれか1つだけ頼むことも、途中でやめることもできます</p>
   <div class="sec__body">
@@ -657,6 +660,14 @@ h1,h2,h3,.say{word-break:auto-phrase;}
         <div class="field">
           <label for="email">メールアドレス<span class="req">必須</span></label>
           <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="purpose">ご用件<span class="req">必須</span></label>
+          <select id="purpose" name="purpose" required>
+            <option value="相談したい">相談したい</option>
+            <option value="見積もりを依頼したい">見積もりを依頼したい</option>
+            <option value="その他">その他</option>
+          </select>
         </div>
         <div class="field">
           <label for="company">会社・団体名<span class="opt">任意</span></label>
